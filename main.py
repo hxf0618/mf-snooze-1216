@@ -8,7 +8,9 @@ CANDIDATES = [
     # scene 5: the nine minutes are exact and universal. voice 5: deadpan
     # diplomat reporting back. twist 5: reframes surrender as a victory
     # over consciousness itself.
-    {"text": "I wasn't ignoring the alarm; I was negotiating a nine-minute ceasefire with consciousness, and I won.",
+    # Revision after running v1: "terms were generous" gives the
+    # negotiation a punchline instead of ending on the claim of winning.
+    {"text": "I wasn't ignoring the alarm; I negotiated a nine-minute ceasefire with consciousness. The terms were generous.",
      "scene": 5, "voice": 5, "twist": 5},
     {"text": "My alarm said rise and shine. I chose neither, but with total conviction.",
      "scene": 3, "voice": 4, "twist": 4},
